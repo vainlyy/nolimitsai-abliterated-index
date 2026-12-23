@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Static index of uncensored and abliterated model variants in the NoLimitsAI public catalog, with catalog prices, routes, and capability labels as recorded on 2026-12-23.">
+<title>Abliterated &amp; Uncensored Model Index — NoLimitsAI catalog variants</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Catalog index · snapshot 2026-12-23</p>
+    <h1>Abliterated &amp; Uncensored Model Index</h1>
+    <p class="tagline">
+      The uncensored-labelled variants in the NoLimitsAI public catalog: 8 of 49
+      listed models, with prices, routes, and capability labels shown exactly as
+      recorded in the catalog snapshot. Unknown values are shown as “Unknown”.
+    </p>
+    <p class="disclosure" role="note" aria-label="Operator and commercial-interest disclosure">
+      <strong>Operated by NoLimitsAI.</strong>
+      Maintained from NoLimitsAI's public catalog. NoLimitsAI is a commercial provider included
+      in this data; inclusion is not independent endorsement.
+    </p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section aria-labelledby="taxonomy-h" class="panel">
+    <h2 id="taxonomy-h">What “Abliterated” and “Uncensored” mean here</h2>
+    <ul class="plain-list">
+      <li>
+        <strong>They are catalog labels.</strong> “Abliterated” and “Uncensored” identify
+        particular model variants in the NoLimitsAI catalog. They describe how the provider
+        lists the variant, not a tested behavior.
+      </li>
+      <li>
+        <strong>Not a guarantee of answers.</strong> No label promises that a model will answer
+        every prompt. The catalog notes that availability varies and that all models follow
+        the terms of service.
+      </li>
+      <li>
+        <strong>Not a quality or safety claim.</strong> Nothing here asserts that an abliterated
+        or uncensored-labelled variant is higher quality, safer, or less safe than any other
+        model. Read the
+        <a href="https://nolimitsai.net/safety">safety and prohibited-content policy</a>
+        for the provider's own rules.
+      </li>
+      <li>
+        <strong>Capability labels are verbatim.</strong> Values such as “supported”,
+        “unverified”, and “unsupported” are copied exactly from the catalog. “unverified”
+        means the catalog has not verified the capability either way.
+      </li>
+      <li>
+        <strong>Provenance.</strong> Data is a first-party public catalog normalization only;
+        no independent model-identity, quality, uptime, or price-verification claim is implied.
+        Prices carry their own “checked at” date and evidence status per record.
+      </li>
+      <li>
+        <strong>Route caveat.</strong> Routes shown below are the catalog's own listings. The
+        catalog's agent notes state that uncensored models work in compatible API clients and
+        CLI, and that web chat uses standard models — treat a “web_chat” listing on these
+        variants accordingly.
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="filters-h" class="panel" id="filters-panel">
+    <h2 id="filters-h">Filter the index</h2>
+    <form id="filters" action="#" method="get">
+      <fieldset id="family-filter">
+        <legend>Family</legend>
+        <!-- checkboxes are generated from the data by app.js -->
+      </fieldset>
+      <fieldset id="route-filter">
+        <legend>Route</legend>
+        <!-- checkboxes are generated from the data by app.js -->
+      </fieldset>
+      <fieldset id="tool-filter">
+        <legend>Tool-calling status (catalog label)</legend>
+        <!-- checkboxes are generated from the data by app.js -->
+      </fieldset>
+      <p class="filter-actions">
+        <button type="reset" id="reset-filters">Reset filters</button>
+      </p>
+    </form>
+  </section>
+
+  <p id="result-status" class="result-status" role="status" aria-live="polite"></p>
+
+  <section aria-labelledby="abliterated-h" id="group-abliterated">
+    <h2 id="abliterated-h">Records named “Abliterated”</h2>
+    <p class="group-note">
+      Variants whose catalog name contains “Abliterated”. The label identifies a catalog
+      variant; it is not a guarantee about answering every prompt or a quality/safety claim.
+    </p>
+    <div id="list-abliterated" class="card-list"></div>
+  </section>
+
+  <section aria-labelledby="other-uncensored-h" id="group-other">
+    <h2 id="other-uncensored-h">Other uncensored-labelled records</h2>
+    <p class="group-note">
+      Entries flagged uncensored in the catalog that are not named “Abliterated”.
+      Same caveat: these are catalog labels, not verified behavior.
+    </p>
+    <div id="list-other" class="card-list"></div>
+  </section>
+
+  <section aria-labelledby="policy-h" class="panel">
+    <h2 id="policy-h">Policies, privacy, and full catalog</h2>
+    <ul class="plain-list">
+      <li>
+        <a href="https://nolimitsai.net/safety">Safety and prohibited content</a> —
+        the provider's safety policy, including how prohibited-content requests are handled.
+      </li>
+      <li>
+        <a href="https://nolimitsai.net/privacy">Privacy policy</a> —
+        how accounts, requests, and archives are handled. Note that ZDR labels describe
+        upstream deployments only, not NoLimitsAI archive retention.
+      </li>
+      <li>
+        <a href="https://nolimitsai.net/terms">Terms of service</a> —
+        the terms all models follow.
+      </li>
+      <li>
+        <a href="https://nolimitsai.net/models">Full model directory</a> —
+        all 49 catalog models, including the 41 entries not covered by this index.
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="selfcheck-h" class="panel">
+    <h2 id="selfcheck-h">Self-check</h2>
+    <p>
+      The page runs integrity checks against the embedded data on load: record counts,
+      verbatim capability labels, exact price values, “Unknown” handling, link formats,
+      disclosure visibility, and filter behavior. Results appear below and in the console.
+    </p>
+    <ul id="selfcheck-results" aria-live="polite">
+      <li>Self-check pending…</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclosure">
+      <strong>Disclosure:</strong> this static index is maintained by NoLimitsAI, a commercial
+      provider. Listing here is from NoLimitsAI's own catalog and is not independent endorsement.
+    </p>
+    <p>
+      Source: <a href="https://nolimitsai.net/models.json">https://nolimitsai.net/models.json</a>
+      · snapshot generated 2026-12-23 ·
+      SHA-256 <code>ce7e7c24e98435c81dc1893b51f333f695b14adb3b6b95f84e24fada59df6944</code>.
+      Unknown values remain unknown; capability labels are preserved verbatim.
+    </p>
+    <p>
+      <a href="https://nolimitsai.net/safety">Safety</a> ·
+      <a href="https://nolimitsai.net/privacy">Privacy</a> ·
+      <a href="https://nolimitsai.net/terms">Terms</a> ·
+      <a href="https://nolimitsai.net/models">Models</a> ·
+      <a href="https://nolimitsai.net/status">Status</a>
+    </p>
+  </div>
+</footer>
+
+<noscript>
+  <p class="noscript-note">
+    This index renders its records with JavaScript from the embedded
+    <code>data.js</code> snapshot, so it needs JavaScript enabled. The data file itself
+    is plain, readable JSON-style JavaScript with no build step or dependencies.
+  </p>
+</noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
